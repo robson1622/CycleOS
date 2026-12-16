@@ -1,0 +1,54 @@
+cmake:
+  application:
+    configuration-dir: '/Users/wendell-mac/cyclo-ws/modules/wasm-micro-runtime/product-mini/platforms/zephyr/simple'
+    source-dir: '/Users/wendell-mac/cyclo-ws/modules/wasm-micro-runtime/product-mini/platforms/zephyr/simple'
+  board:
+    name: 'rpi_pico2'
+    path:
+     - '/Users/wendell-mac/cyclo-ws/zephyr/boards/raspberrypi/rpi_pico2'
+    qualifiers: 'rp2350a/m33_0'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/bindings'
+    extra-user-files:
+     - '/Users/wendell-mac/cyclo-ws/zephyr/snippets/cdc-acm-console/cdc-acm-console.overlay'
+    files:
+     - '/Users/wendell-mac/cyclo-ws/zephyr/boards/raspberrypi/rpi_pico2/rpi_pico2_rp2350a_m33_0.dts'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/snippets/cdc-acm-console/cdc-acm-console.overlay'
+    include-dirs:
+     - '/Users/wendell-mac/cyclo-ws/zephyr/include'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/include/zephyr'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/common'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/vendor'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/tricore'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/rx'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/x86'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/xtensa'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/sparc'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/riscv'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/posix'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/arm64'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/arm'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts/arc'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/dts'
+  kconfig:
+    extra-user-files:
+     - '/Users/wendell-mac/cyclo-ws/zephyr/snippets/cdc-acm-console/cdc-acm-console.conf'
+    files:
+     - '/Users/wendell-mac/cyclo-ws/zephyr/boards/raspberrypi/rpi_pico2/rpi_pico2_rp2350a_m33_0_defconfig'
+     - '/Users/wendell-mac/cyclo-ws/modules/wasm-micro-runtime/product-mini/platforms/zephyr/simple/prj.conf'
+     - '/Users/wendell-mac/cyclo-ws/zephyr/snippets/cdc-acm-console/cdc-acm-console.conf'
+    user-files:
+     - '/Users/wendell-mac/cyclo-ws/modules/wasm-micro-runtime/product-mini/platforms/zephyr/simple/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/Users/wendell-mac/zephyr-sdk-1.0.1'
+  zephyr:
+    version: '4.5.0'
+    zephyr-base: '/Users/wendell-mac/cyclo-ws/zephyr'
+version: '0.1.0'
+west:
+  command: '/Users/wendell-mac/cyclo-ws/.venv/bin/west build -p always -b rpi_pico2/rp2350a/m33_0 -S cdc-acm-console modules/wasm-micro-runtime/product-mini/platforms/zephyr/simple -d build/wamr-pico'
+  topdir: '/Users/wendell-mac/cyclo-ws'
+  version: '1.5.0'

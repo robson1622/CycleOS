@@ -1,0 +1,13 @@
+# Target labels
+ wasm_app
+# Source files and their labels
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/CMakeFiles/wasm_app
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/CMakeFiles/wasm_app.rule
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/CMakeFiles/wasm_app-complete.rule
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/wasm_app-prefix/src/wasm_app-stamp/wasm_app-build.rule
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/wasm_app-prefix/src/wasm_app-stamp/wasm_app-configure.rule
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/wasm_app-prefix/src/wasm_app-stamp/wasm_app-download.rule
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/wasm_app-prefix/src/wasm_app-stamp/wasm_app-install.rule
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/wasm_app-prefix/src/wasm_app-stamp/wasm_app-mkdir.rule
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/wasm_app-prefix/src/wasm_app-stamp/wasm_app-patch.rule
+/Users/wendell-mac/cyclo-ws/build/wamr-pico/wasm_app-prefix/src/wasm_app-stamp/wasm_app-update.rule

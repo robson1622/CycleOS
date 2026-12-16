@@ -1,0 +1,4 @@
+"wasm-micro-runtime":"/Users/wendell-mac/cyclo-ws/modules/wasm-micro-runtime":"/Users/wendell-mac/cyclo-ws/modules/wasm-micro-runtime/zephyr"
+"cmsis_6":"/Users/wendell-mac/cyclo-ws/modules/hal/cmsis_6":"${ZEPHYR_CMSIS_6_CMAKE_DIR}"
+"hal_rpi_pico":"/Users/wendell-mac/cyclo-ws/modules/hal/rpi_pico":"${ZEPHYR_HAL_RPI_PICO_CMAKE_DIR}"
+"lvgl":"/Users/wendell-mac/cyclo-ws/modules/lib/gui/lvgl":"${ZEPHYR_LVGL_CMAKE_DIR}"

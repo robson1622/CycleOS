@@ -1,0 +1,24 @@
+menu "wasm-micro-runtime (/Users/wendell-mac/cyclo-ws/modules/wasm-micro-runtime)"
+osource "/Users/wendell-mac/cyclo-ws/modules/wasm-micro-runtime/zephyr/Kconfig"
+config ZEPHYR_WASM_MICRO_RUNTIME_MODULE
+	bool
+	default y
+endmenu
+menu "cmsis_6 (/Users/wendell-mac/cyclo-ws/modules/hal/cmsis_6)"
+osource "$(ZEPHYR_CMSIS_6_KCONFIG)"
+config ZEPHYR_CMSIS_6_MODULE
+	bool
+	default y
+endmenu
+menu "hal_rpi_pico (/Users/wendell-mac/cyclo-ws/modules/hal/rpi_pico)"
+osource "$(ZEPHYR_HAL_RPI_PICO_KCONFIG)"
+config ZEPHYR_HAL_RPI_PICO_MODULE
+	bool
+	default y
+endmenu
+menu "lvgl (/Users/wendell-mac/cyclo-ws/modules/lib/gui/lvgl)"
+osource "/Users/wendell-mac/cyclo-ws/modules/lib/gui/lvgl/zephyr/Kconfig"
+config ZEPHYR_LVGL_MODULE
+	bool
+	default y
+endmenu

@@ -1,0 +1,26 @@
+/Users/wendell-mac/cyclo-ws/build/lvgl/zephyr/zephyr.dts.pre: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/SDKSettings.json \
+  /Users/wendell-mac/cyclo-ws/zephyr/misc/empty_file.c \
+  /Users/wendell-mac/cyclo-ws/zephyr/boards/native/native_sim/native_sim_64.dts \
+  /Users/wendell-mac/cyclo-ws/zephyr/boards/native/native_sim/native_sim.dts \
+  /Users/wendell-mac/cyclo-ws/zephyr/dts/common/freq.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/dts/posix/posix.dtsi \
+  /Users/wendell-mac/cyclo-ws/zephyr/dts/common/skeleton.dtsi \
+  /Users/wendell-mac/cyclo-ws/zephyr/dts/common/mem.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/dt-bindings/adc/adc.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/dt-bindings/dt-util.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/sys/util_macro.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/sys/util_internal.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/sys/util_loops.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/sys/util_listify.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/sys/util_internal_is_eq.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/sys/util_internal_util_inc.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/sys/util_internal_util_dec.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/sys/util_internal_util_x2.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/dt-bindings/display/panel.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/dt-bindings/i2c/i2c.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/dt-bindings/gpio/gpio.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/samples/subsys/display/lvgl/boards/native_sim_native_64.overlay \
+  /Users/wendell-mac/cyclo-ws/zephyr/samples/subsys/display/lvgl/boards/native_sim.overlay \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/dt-bindings/input/input-event-codes.h \
+  /Users/wendell-mac/cyclo-ws/zephyr/include/zephyr/dt-bindings/lvgl/lvgl.h

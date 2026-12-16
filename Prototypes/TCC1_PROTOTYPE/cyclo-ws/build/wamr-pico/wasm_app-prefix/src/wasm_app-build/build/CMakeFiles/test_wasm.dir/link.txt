@@ -1,0 +1,1 @@
+/Users/wendell-mac/wasi-sdk/bin/clang --target=wasm32-wasip1 -nostdlib -z stack-size=128 -Wl,--initial-memory=65536 -Wl,--global-base=0 -Wl,--export=main -Wl,--export=__main_argc_argv -Wl,--export=__data_end -Wl,--export=__heap_base -Wl,--strip-all -Wl,--no-entry -Wl,--allow-undefined CMakeFiles/test_wasm.dir/main.c.obj -o test_wasm.wasm
